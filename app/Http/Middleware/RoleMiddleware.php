@@ -8,6 +8,7 @@ use Symfony\Component\HttpFoundation\Response;
  
 class RoleMiddleware
 {
+    
     /**
      * Meloloskan request hanya jika role pengguna sama dengan
      * role yang ditulis pada route, misalnya middleware('role:admin').
@@ -18,9 +19,6 @@ class RoleMiddleware
             abort(403, 'Halaman ini khusus untuk ' . $role . '.');
         }
  
-        return $next($request);
-    }
-}
 
         return $next($request);
     }
